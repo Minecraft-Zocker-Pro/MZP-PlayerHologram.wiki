@@ -10,7 +10,7 @@
     <tr>
       <td>/ph</td>
       <td>mzp.playerhologram.command.player</td>
-      <td></td>
+      <td>Open the main menu</td>
   </tr> 
   </table>
 <h3>Admin</h3>
