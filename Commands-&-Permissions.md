@@ -12,6 +12,11 @@
       <td>mzp.playerhologram.command.player</td>
       <td>Open the main menu</td>
   </tr> 
+    <tr>
+      <td></td>
+      <td>mzp.playerhologram.group.GROUP</td>
+      <td>Give the player the specific group from the config</td>
+  </tr> 
   </table>
 <h3>Admin</h3>
   <table>
