@@ -23,7 +23,7 @@ Example output
 The name "vip" can be changed how you want it. <br>
 "Amount" means, how many holograms can the player have. <br>
 "Line Min" means, how many minimum lines can have his hologram. <br>
-"Line Max" means, how many maximum lines ca have his hologram. <br>
+"Line Max" means, how many maximum lines can have his hologram. <br>
 </p>
 
 <b>How can I assign the group?<b>
