@@ -30,3 +30,8 @@ The name "vip" can be changed how you want it. <br>
 <p>
 You can asign the group with your permission system. In this example the permission would be "mzp.playerhologram.group.vip".
 </p>
+
+<b>Why everyone have 3 holograms as default?</b>
+<p>
+If you didn't setup the group system correctly for your players, then the plugin will use 3 holograms as default.
+</p>
